@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "note 有料記事チェッカー",
+  "version": "1.0.0",
+  "description": "noteの記事を開いたときに、購入やメンバーシップ参加が必要な部分を知らせます。",
+  "content_scripts": [
+    {
+      "matches": ["https://note.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
